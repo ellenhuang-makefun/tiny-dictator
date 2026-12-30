@@ -2,8 +2,9 @@
 """One-sentence excuse from the bus itself.
 
 The bus rolled right past a waiting rider's wave. Its excuse:
-a toddler in seat 2 had finally fallen asleep, and no wave is
-worth waking the tiny dictator. Standard library only, no
+all 38 aboard saw the wave, and stopping would have ruined
+the passengers' only moment of teamwork all week. Standard
+library only, no
 network, deterministic output.
 """
 
@@ -13,9 +14,9 @@ from pathlib import Path
 
 def build_entry() -> str:
     """Return the single-sentence excuse, spoken by the bus."""
-    opening = "At 8:10 the toddler in seat 2 had finally fallen asleep,"
-    middle = "so I rolled past your wave"
-    ending = "rather than wake the tiny dictator."
+    opening = "All 38 of us saw you wave,"
+    middle = "and stopping would have ruined"
+    ending = "my passengers' only moment of teamwork all week."
     return f"{opening} {middle} {ending}"
 
 
